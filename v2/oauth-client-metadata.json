@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Tanujhub/mcp-client-metadata@main/v2/oauth-client-metadata.json",
+  "client_name": "AntiGem ElevenLabs MCP Client",
+  "redirect_uris": [
+    "http://localhost:15849/oauth/callback",
+    "http://127.0.0.1:15849/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
